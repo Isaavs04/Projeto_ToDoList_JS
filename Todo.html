@@ -11,18 +11,98 @@
 </head>
 
 <body>
-    <div id="Todo">
-        <div id="criarTarefas">
-        <h1>To do list</h1>
-        <input type="text" placeholder="Digite aqui sua tarefa" id="tarefa">
-        <input type="date" id="dataTarefa">
+<div id="Cabecalho">
+    <button id="btnCriarTarefa">Criar</button>
+    <button id="btnGerenciarTarefa">Gerenciar</button>
+    <button id="btnHistoricoTarefa">Historico</button>
+</div>
+<div id="criarTarefa">
+    <button id="btnAdicionar">Adicionar</button>
+       <div id="cardCriacao">
+        <label>Título da tarefa</label>
+        <input type="text" placeholder="Fazer compras">
         <br>
-        <button id="btnAdicionar">Adicionar</button>
+        <label>Categoria</label>
+        <select>
+            <option>Selecione</option>
+            <option></option>
+            <option></option>
+            <option></option>
+            <option></option>
+            <option></option>
+        </select>
+        <br>
+        <label>Prioridade</label>
+        <select>
+            <option>Selecione</option>
+            <option></option>
+            <option></option>
+            <option>Urgente</option>
+        </select>
+        <br>
+        <label>Tarefa com prazo</label>
+        <input type="radio" name="prazo" value="sim" checked><label>Sim</label>
+        <input type="radio" name="prazo" value="nao"><label>Não</label> 
+        <label>Data final da tarefa</label>
+        <br>
+        <input type="date">   
+        <br>
+        <label>Descrição</label>
+        <br>
+        <textarea id="descricao" name="descricao" rows="4" cols="50"></textarea>
+       </div>
     </div>
-    <br>
-    <h2>Tarefas</h2>
-    <div id="listaTarefas"></div>
-    </div>
+</div>
+<br>
+<div id="gerenciarTarefa">
+<h2>Tarefas</h2>
+<input type="text">
+<div id="filtroBar">
+    <label>Prioridade</label>
+    <select>
+        <option>Selecione</option>
+        <option></option>
+        <option></option>
+        <option></option>
+    </select>
+    <label>Categoria</label>
+    <select>
+        <option>Selecione</option>
+        <option></option>
+        <option></option>
+        <option></option>
+        <option></option>
+    </select>
+    <label>De</label>
+    <input type="date">
+    <label>Até</label>
+    <input type="date">
+</div>
+<br>
+</div>
+<div id="historicoTarefa">
+<input type="text">
+<div id="filtroBar">
+    <label>Prioridade</label>
+    <select>
+        <option>Selecione</option>
+        <option></option>
+        <option></option>
+        <option></option>
+    </select>
+    <label>Categoria</label>
+    <select>
+        <option>Selecione</option>
+        <option></option>
+        <option></option>
+        <option></option>
+        <option></option>
+    </select>
+    <label>De</label>
+    <input type="date">
+    <label>Até</label>
+    <input type="date">
+</div>
 </body>
 
 </html>
