@@ -1,11 +1,199 @@
+html {
+  scroll-behavior: smooth;
+}
 body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    align-content: center;
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
     min-height: 100vh;
     background-color: #F1FAEE;
     margin: 0;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: #1D3557;
+}
+#tela{
+    padding: 50px;
+}
+
+/**Cabeçalho*/
+#Cabecalho{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: #1D3557;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: start;
+}
+#Cabecalho button{
+    margin-top: 20px;
+}
+
+/*Criar*/
+#criarTarefa{
+    height: 100vh;
+}
+
+#cardCriacao{
+    background-color: #F1FAEE;
+    height: 80vh;
+    box-shadow: 0px 2px rgba(0, 0, 0, 0.383);
+    border: 1px solid black;
+    border-radius: 15px;
+    margin: 20px
+}
+#cabecalhoCard{
+    height: 50px;
+    background-color: #E63946;
+    color: #F1FAEE;
+    padding: 20px;
+    border-bottom: 1px solid black;
+    border-radius: 15px 15px 0px 0px;
+    text-align: center;
+    text-transform: uppercase;
+}
+#conteudoCard{
+    padding: 20px;
+}
+#conteudoCard textarea{
+    width: 450px;
+    text-align: left;
+}
+#conteudoCard select{
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    height: 30px;
+    box-shadow: 0px 3px rgba(0, 0, 0, 0.117);
+    color: rgb(91, 91, 91);
+}
+#conteudoCard input{
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    height: 30px;
+    box-shadow: 0px 3px rgba(0, 0, 0, 0.117);
+    color: rgb(91, 91, 91);
+}
+.campoLinha {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: 12px;
+}
+.opcoes-inline {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+#cardCriacao label{
+    text-transform: capitalize;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#centralizar{
+    display: block;
+  margin-inline: auto;
+}
+/*Gerenciar*/
+#gerenciarTarefa{
+    height: 100vh;
+}
+#gerenciarTarefa h2{
+    text-transform: uppercase;
+    font-size: x-large;
+    text-align: center;
+}
+.filtroBar{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #E63946;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 0px 0px 20px 20px;
+    margin-top: 15px;
+    color: #F1FAEE;
+    font-weight: bold;
+    margin-top: 0px;
+}
+.filtroBar select{
+    background-color: #F1FAEE;
+    color: #E63946;
+    font-weight: bold;
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    width: 100px;
+}
+.tituloFiltro{
+    background-color: white;
+    color: #E63946;
+    padding: 10px;
+    margin-bottom: 0px;
+    border-radius:15px 15px 0px 0px ;
+    border: black 1px solid;
+    border-bottom: none;
+}
+.filtroBar input{
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #F1FAEE;
+    color: #E63946;
+}
+.pesquisa{
+    display: flex;
+    align-items: stretch;
+}
+.pesquisa .searchBar {
+  flex: 1; 
+  min-width: 0; 
+}
+.btn-pesquisa{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 60%; 
+    max-height: 60%;
+    background-color: #E63946;
+    border: black 1px solid;
+    border-left: none;
+    border-radius: 0px 15px 15px 0px;
+}
+/*Histórico*/
+#historicoTarefa{
+    height: 100vh;
+}
+#tituloHistorico{
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/*Template CSS*/
+.estilo-btn{
+    background-color: #457B9D;
+    color: white;
+    width: 200px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: ease 0.5s;
+}
+.estilo-btn:hover{
+    background-color: #619cc1;
+}
+.searchBar{
+    height: 40px;
+    border-radius: 15px 0px 0px 15px;
+}
+#criarTarefa,
+#gerenciarTarefa,
+#historicoTarefa,
+#tituloHistorico {
+  scroll-margin-top: 32px;
 }

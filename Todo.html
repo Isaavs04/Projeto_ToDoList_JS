@@ -11,98 +11,154 @@
 </head>
 
 <body>
-<div id="Cabecalho">
-    <button id="btnCriarTarefa">Criar</button>
-    <button id="btnGerenciarTarefa">Gerenciar</button>
-    <button id="btnHistoricoTarefa">Historico</button>
-</div>
-<div id="criarTarefa">
-    <button id="btnAdicionar">Adicionar</button>
-       <div id="cardCriacao">
-        <label>Título da tarefa</label>
-        <input type="text" placeholder="Fazer compras">
+    <div id="Cabecalho">
+        <a href="#criarTarefa" class="navegacao"><img src="/img/edit.png"></a>
         <br>
-        <label>Categoria</label>
-        <select>
-            <option>Selecione</option>
-            <option></option>
-            <option></option>
-            <option></option>
-            <option></option>
-            <option></option>
-        </select>
+        <a href="#gerenciarTarefa" class="navegacao"><img src="/img/to-do-list.png"></a>
         <br>
-        <label>Prioridade</label>
-        <select>
-            <option>Selecione</option>
-            <option></option>
-            <option></option>
-            <option>Urgente</option>
-        </select>
-        <br>
-        <label>Tarefa com prazo</label>
-        <input type="radio" name="prazo" value="sim" checked><label>Sim</label>
-        <input type="radio" name="prazo" value="nao"><label>Não</label> 
-        <label>Data final da tarefa</label>
-        <br>
-        <input type="date">   
-        <br>
-        <label>Descrição</label>
-        <br>
-        <textarea id="descricao" name="descricao" rows="4" cols="50"></textarea>
-       </div>
+        <a href="#tituloHistorico" class="navegacao"><img src="/img/check-circle.png"></a>
     </div>
-</div>
-<br>
-<div id="gerenciarTarefa">
-<h2>Tarefas</h2>
-<input type="text">
-<div id="filtroBar">
-    <label>Prioridade</label>
-    <select>
-        <option>Selecione</option>
-        <option></option>
-        <option></option>
-        <option></option>
-    </select>
-    <label>Categoria</label>
-    <select>
-        <option>Selecione</option>
-        <option></option>
-        <option></option>
-        <option></option>
-        <option></option>
-    </select>
-    <label>De</label>
-    <input type="date">
-    <label>Até</label>
-    <input type="date">
-</div>
-<br>
-</div>
-<div id="historicoTarefa">
-<input type="text">
-<div id="filtroBar">
-    <label>Prioridade</label>
-    <select>
-        <option>Selecione</option>
-        <option></option>
-        <option></option>
-        <option></option>
-    </select>
-    <label>Categoria</label>
-    <select>
-        <option>Selecione</option>
-        <option></option>
-        <option></option>
-        <option></option>
-        <option></option>
-    </select>
-    <label>De</label>
-    <input type="date">
-    <label>Até</label>
-    <input type="date">
-</div>
+    <div id="tela">
+        <div id="criarTarefa">
+            <div id="cardCriacao">
+                <div id="cabecalhoCard">
+                    <h2>Criar tarefa</h2>
+                </div>
+                <div id="conteudoCard">
+                    <div class="campoLinha">
+                        <label>Título da tarefa</label>
+                        <input type="text" placeholder="Fazer compras">
+                    </div>
+                    <div class="campoLinha">
+                        <label>Categoria</label>
+                        <select>
+                            <option>Selecione</option>
+                            <option>Trabalho</option>
+                            <option>Estudo</option>
+                            <option>Pessoal</option>
+                            <option>Casa</option>
+                            <option>Rotina</option>
+                            <option>Financeiro</option>
+                            <option>Saúde</option>
+                            <option>Nova categoria +</option>
+                        </select>
+                    </div>
+                    <div class="campoLinha">
+                        <label>Prioridade</label>
+                        <select>
+                            <option>Selecione</option>
+                            <option>Baixa</option>
+                            <option>Média</option>
+                            <option>Urgente</option>
+                        </select>
+                    </div>
+                    <div class="campoLinha">
+                        <label>Tarefa com prazo</label>
+                        <div class="opcoes-inline">
+                            <input type="radio" name="prazo" value="sim" checked><label>Sim</label>
+                            <input type="radio" name="prazo" value="nao"><label>Não</label>
+                        </div>
+                    </div>
+                    <div class="campoLinha">
+                         <label>Data inicial da tarefa</label>
+                        <input type="date">
+                        <label>Data final da tarefa</label>
+                        <input type="date">
+                    </div>
+                    <br>
+                    <hr>
+                    <br>
+                    <label>Descrição</label>
+                    <br>
+                    <br>
+                    <textarea id="descricao" name="descricao" rows="4" cols="50"></textarea>
+                    <br>
+                    <br>
+                    <button class="estilo-btn" id="centralizar">Adicionar</button>
+                </div>
+            </div>
+        </div>
+
+        <br>
+        <div id="gerenciarTarefa">
+            <h2>Tarefas</h2>
+            <div class="pesquisa">
+                <input type="text" class="searchBar">
+                <button type="button" class="btn-pesquisa" aria-label="Pesquisar">
+                    <img src="/img/magnifying-glass.png" alt="">
+                </button>
+            </div>
+            <h3 class="tituloFiltro">Filtros</h3>
+            <div class="filtroBar">
+                <div>
+                    <label>Prioridade</label>
+                    <select>
+                        <option>Selecione</option>
+                        <option></option>
+                        <option></option>
+                        <option></option>
+                    </select>
+                </div>
+                <div>
+                    <label>Categoria</label>
+                    <select>
+                        <option>Selecione</option>
+                        <option></option>
+                        <option></option>
+                        <option></option>
+                        <option></option>
+                    </select>
+                </div>
+                <div>
+                    <label>De</label>
+                    <input type="date">
+                    <label>Até</label>
+                    <input type="date">
+                </div>
+            </div>
+            <div id="tarefasListadas">
+
+            </div>
+        </div>
+        <br>
+        <h2 id="tituloHistorico">Histórico</h2>
+        <div id="historicoTarefa">
+            <div class="pesquisa">
+                <input type="text" class="searchBar">
+                <button type="button" class="btn-pesquisa" aria-label="Pesquisar">
+                    <img src="/img/magnifying-glass.png" alt="">
+                </button>
+            </div>
+            <h3 class="tituloFiltro">Filtros</h3>
+            <div class="filtroBar">
+                <div>
+                    <label>Prioridade</label>
+                    <select>
+                        <option>Selecione</option>
+                        <option></option>
+                        <option></option>
+                        <option></option>
+                    </select>
+                </div>
+                <div>
+                    <label>Categoria</label>
+                    <select>
+                        <option>Selecione</option>
+                        <option></option>
+                        <option></option>
+                        <option></option>
+                        <option></option>
+                    </select>
+                </div>
+                <div>
+                    <label>De</label>
+                    <input type="date">
+                    <label>Até</label>
+                    <input type="date">
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>
