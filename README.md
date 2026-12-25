@@ -17,7 +17,7 @@ Projeto pessoal realizado para treinar lógica matemática e tratamento de erros
 - [x] Adicionar tarefa com data. 
 - [x] Apagar tarefa.
 
-## Como Executar o Projeto
+## ✦ Como Executar o Projeto
 
  Passo a Passo
 
@@ -25,8 +25,8 @@ Projeto pessoal realizado para treinar lógica matemática e tratamento de erros
    ```bash
    git clone [https://github.com/Isaavs04/Conversor_de_moeda_WindowsForms.git](https://github.com/Isaavs04/Projeto_ToDoList_JS.git)
 
-#Créditos
-[ ] - Chanut
-[ ] - Arkinasi
-[ ] - Magnific
-[ ] - GOFOX
+## ✦ Créditos
+- Chanut
+- Arkinasi
+- Magnific
+- GOFOX
